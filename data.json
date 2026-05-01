@@ -1,0 +1,49 @@
+[
+  {
+    "country": "united-states",
+    "statutoryInterestPct": null,
+    "maxPct": null,
+    "flatFee": null,
+    "gracePeriodDays": null,
+    "basis": "contractual",
+    "notes": "No federal statutory late-payment interest on B2B invoices. Rates are contractual and state usury caps apply (e.g., New York 16% annual on written contracts). Enforce via contract clause (e.g., 1.5% monthly / 18% APR) and small-claims court if unpaid.",
+    "source_url": "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances",
+    "verified_date": "2026-04-24"
+  },
+  {
+    "country": "hong-kong",
+    "statutoryInterestPct": null,
+    "maxPct": null,
+    "flatFee": null,
+    "gracePeriodDays": null,
+    "basis": "contractual",
+    "notes": "No statutory commercial late-payment interest regime. Fees and interest are whatever the contract specifies. Common commercial rate: 1.5%/month or Hong Kong prime + 3%. Dispute via Small Claims Tribunal for amounts up to HK$75,000.",
+    "source_url": "https://www.gov.hk/en/residents/government/judicial/smallclaim/smalintro.htm",
+    "verified_date": "2026-04-24"
+  },
+  {
+    "country": "singapore",
+    "statutoryInterestPct": null,
+    "maxPct": null,
+    "flatFee": null,
+    "gracePeriodDays": null,
+    "basis": "contractual",
+    "notes": "No across-the-board statutory B2B late-payment interest. Contract terms govern. Construction industry has a dedicated regime (Building and Construction Industry Security of Payment Act). Most freelance invoices rely on contractual 1-2%/month clauses and demand letters.",
+    "source_url": "https://www.iras.gov.sg/taxes/individual-income-tax/self-employed-and-partnerships",
+    "verified_date": "2026-04-24"
+  },
+  {
+    "country": "united-kingdom",
+    "statutoryInterestPct": 8,
+    "maxPct": null,
+    "flatFee": {
+      "amount": 40,
+      "currency": "GBP"
+    },
+    "gracePeriodDays": 30,
+    "basis": "statutory",
+    "notes": "Late Payment of Commercial Debts (Interest) Act 1998 entitles the supplier to statutory interest of 8% + Bank of England base rate, plus a fixed debt-recovery fee (£40 for debts under £1,000; £70 up to £10,000; £100 above £10,000) and reasonable recovery costs. Default payment term is 30 days from invoice or goods received if no contract term agreed.",
+    "source_url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
+    "verified_date": "2026-04-24"
+  }
+]
